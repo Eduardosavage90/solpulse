@@ -1,0 +1,1 @@
+{"outputDirectory":"public","rewrites":[{"source":"/api/pulse","destination":"/api/pulse.js"}]}
